@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Produtos para a barba em 2027: Onde Realmente Compensa Investir?"
 description: "Descubra quando vale a pena investir em produtos premium para barba e onde encontrar opções econômicas que também oferecem qualidade. Tire suas dúvidas sobre como cuidar da sua pelagem facial de forma eficaz."
 pubDate: "2026-12-22"
-heroImage: "/images/barato-vs-premium-em-produtos-para-a-barba-em-2027-onde-realmente-compensa-inves.jpg"
+heroImage: "https://images.pexels.com/photos/7518694/pexels-photo-7518694.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com a barba"
   - "produtos para barbas"

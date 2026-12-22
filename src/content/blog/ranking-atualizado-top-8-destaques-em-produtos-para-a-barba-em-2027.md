@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 8 Destaques em Produtos para a barba em 2027"
 description: "Descubra os melhores produtos para barba em 2027! Este artigo oferece um ranking atualizado e detalhado dos top 8 itens essenciais para cuidados com a barba."
 pubDate: "2026-12-22"
-heroImage: "/images/ranking-atualizado-top-8-destaques-em-produtos-para-a-barba-em-2027.jpg"
+heroImage: "https://images.pexels.com/photos/20886468/pexels-photo-20886468.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ranking"
   - "atualizado"

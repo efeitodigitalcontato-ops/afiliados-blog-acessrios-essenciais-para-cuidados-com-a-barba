@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Produtos para a barba em 2027 na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Produtos para a barba em 2027 na Prática — Veja o Veredito"
 pubDate: "2026-12-22"
-heroImage: "/images/review-completo-testamos-produtos-para-a-barba-em-2027-na-pratica-veja-o-veredit.jpg"
+heroImage: "https://images.pexels.com/photos/30473035/pexels-photo-30473035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "produtos para barba"
   - "óleo de argan para barbas"

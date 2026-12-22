@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Produtos para a barba em 2027 que Você Precisa Saber"
 description: "Descubra os mitos e verdades sobre produtos para barba em 2027. Saiba o que funciona de verdade e tome decisões informadas antes de comprar."
 pubDate: "2026-12-22"
-heroImage: "/images/mitos-e-verdades-sobre-produtos-para-a-barba-em-2027-que-voce-precisa-saber.jpg"
+heroImage: "https://images.pexels.com/photos/6337157/pexels-photo-6337157.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "produtos-barba-2027"
   - "cuidados-com-barba"

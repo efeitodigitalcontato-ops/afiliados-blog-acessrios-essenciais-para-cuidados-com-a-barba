@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Produtos para a barba em 2027 Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Produtos para a barba em 2027 Respondidas por Especialistas"
 pubDate: "2026-12-22"
-heroImage: "/images/perguntas-frequentes-sobre-produtos-para-a-barba-em-2027-respondidas-por-especia.jpg"
+heroImage: "https://images.pexels.com/photos/5812311/pexels-photo-5812311.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "produtosbarbabrasil"
   - "cuidoabarbabrasil"

@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Produtos para a barba em 2027"
 description: "Em 2027, saiba os sinais claros que indicam quando é hora de trocar seus produtos para a barba. Descubra as melhores opções e conselhos especializados neste guia completo."
 pubDate: "2026-12-22"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-produtos-para-a-barba-em-2027.jpg"
+heroImage: "https://images.pexels.com/photos/5812315/pexels-photo-5812315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "trocar-produtos-para-barba"
   - "2027-tendencias-barbearia"

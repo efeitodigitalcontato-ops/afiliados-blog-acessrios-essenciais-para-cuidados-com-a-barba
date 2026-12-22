@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Produtos para a barba em 2027 Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Produtos para a barba em 2027 Comum de um Profissional"
 pubDate: "2026-12-22"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-produtos-para-a-barba-em-2027-comum-de-um-.jpg"
+heroImage: "https://images.pexels.com/photos/3998421/pexels-photo-3998421.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados pessoais"
   - "barbear-se"

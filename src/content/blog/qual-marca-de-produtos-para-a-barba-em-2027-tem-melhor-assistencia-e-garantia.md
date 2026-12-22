@@ -2,7 +2,7 @@
 title: "Qual Marca de Produtos para a barba em 2027 Tem Melhor Assistência e Garantia?"
 description: "Descubra qual marca de produtos para barba em 2027 oferece assistência e garantia excepcionais. Saiba quais fatores avaliar antes da compra."
 pubDate: "2026-12-22"
-heroImage: "/images/qual-marca-de-produtos-para-a-barba-em-2027-tem-melhor-assistencia-e-garantia.jpg"
+heroImage: "https://images.pexels.com/photos/13013762/pexels-photo-13013762.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "produtos de barbear"
   - "assistência ao cliente"

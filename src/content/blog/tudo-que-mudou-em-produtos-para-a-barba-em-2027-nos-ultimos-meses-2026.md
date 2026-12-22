@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Produtos para a barba em 2027 Nos Últimos Meses [2026]"
 description: "Descubra as últimas inovações em produtos para barba no mercado de 2027 e aproveite os conselhos essenciais para cuidar da sua pelagem facial com elegância."
 pubDate: "2026-12-22"
-heroImage: "/images/tudo-que-mudou-em-produtos-para-a-barba-em-2027-nos-ultimos-meses-2026.jpg"
+heroImage: "https://images.pexels.com/photos/37043607/pexels-photo-37043607.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Cuidado com Barbas"
   - "Produtos Para Barba"

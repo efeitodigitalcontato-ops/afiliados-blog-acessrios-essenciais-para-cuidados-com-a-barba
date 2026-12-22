@@ -2,7 +2,7 @@
 title: "Testei Produtos para a barba em 2027 por 30 Dias: O Que Realmente Importa"
 description: "Descubra os melhores produtos para barba do mercado em 2027 após um mês de uso. Aprenda a escolher o melhor produto com critérios práticos e conselhos valiosos."
 pubDate: "2026-12-22"
-heroImage: "/images/testei-produtos-para-a-barba-em-2027-por-30-dias-o-que-realmente-importa.jpg"
+heroImage: "https://images.pexels.com/photos/8789590/pexels-photo-8789590.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com a barba"
   - "produtos de cabelo masculino"

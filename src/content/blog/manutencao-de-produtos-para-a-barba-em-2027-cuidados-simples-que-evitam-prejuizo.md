@@ -2,7 +2,7 @@
 title: "Manutenção de Produtos para a barba em 2027: Cuidados Simples Que Evitam Prejuízo"
 description: "Descubra os segredos da manutenção perfeita para sua barba em 2027. Aprenda a evitar prejuízos e escolher o melhor produto."
 pubDate: "2026-12-22"
-heroImage: "/images/manutencao-de-produtos-para-a-barba-em-2027-cuidados-simples-que-evitam-prejuizo.jpg"
+heroImage: "https://images.pexels.com/photos/34823990/pexels-photo-34823990.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com a barba"
   - "produtos para barbas"

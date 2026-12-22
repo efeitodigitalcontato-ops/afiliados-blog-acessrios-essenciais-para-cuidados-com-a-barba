@@ -2,7 +2,7 @@
 title: "Alternativas a Produtos para a barba em 2027: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Produtos para a barba em 2027: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-22"
-heroImage: "/images/alternativas-a-produtos-para-a-barba-em-2027-opcoes-economicas-que-surpreendem.jpg"
+heroImage: "https://images.pexels.com/photos/30473035/pexels-photo-30473035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com barba"
   - "produtos econômicos para barbas"

@@ -2,7 +2,7 @@
 title: "Quanto Custa Produtos para a barba em 2027 Hoje e Onde Encontrar Mais Barato?"
 description: "Descubra os custos atuais e futuros dos produtos para barba em 2027. Saiba onde encontrar as melhores opções por preços acessíveis."
 pubDate: "2026-12-22"
-heroImage: "/images/quanto-custa-produtos-para-a-barba-em-2027-hoje-e-onde-encontrar-mais-barato.jpg"
+heroImage: "https://images.pexels.com/photos/5812315/pexels-photo-5812315.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidado com a barba"
   - "produtos para barbas"

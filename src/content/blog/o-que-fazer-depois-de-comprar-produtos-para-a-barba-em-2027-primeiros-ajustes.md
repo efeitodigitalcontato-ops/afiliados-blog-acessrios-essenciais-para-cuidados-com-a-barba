@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Produtos para a barba em 2027: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Produtos para a barba em 2027: Primeiros Ajustes"
 pubDate: "2026-12-22"
-heroImage: "/images/o-que-fazer-depois-de-comprar-produtos-para-a-barba-em-2027-primeiros-ajustes.jpg"
+heroImage: "https://images.pexels.com/photos/11403966/pexels-photo-11403966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "creme para barbas"
   - "óleo de barba"

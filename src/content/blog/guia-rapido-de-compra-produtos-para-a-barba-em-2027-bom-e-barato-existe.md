@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Produtos para a barba em 2027 Bom e Barato Existe?"
 description: "Descubra os produtos para barba mais econômicos e eficazes de 2027. Esse guia completo ajuda você a escolher o melhor item sem comprometer sua qualidade."
 pubDate: "2026-12-22"
-heroImage: "/images/guia-rapido-de-compra-produtos-para-a-barba-em-2027-bom-e-barato-existe.jpg"
+heroImage: "https://images.pexels.com/photos/39559250/pexels-photo-39559250.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "produto-barba-2023"
   - "cuidados-com-a-pele"

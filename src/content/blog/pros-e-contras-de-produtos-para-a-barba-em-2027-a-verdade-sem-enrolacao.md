@@ -2,7 +2,7 @@
 title: "Prós e Contras de Produtos para a barba em 2027: A Verdade Sem Enrolação"
 description: "Prós e Contras de Produtos para a barba em 2027: A Verdade Sem Enrolação"
 pubDate: "2026-12-22"
-heroImage: "/images/pros-e-contras-de-produtos-para-a-barba-em-2027-a-verdade-sem-enrolacao.jpg"
+heroImage: "https://images.pexels.com/photos/6080361/pexels-photo-6080361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "produtos para barba"
   - "cuidado com a barba"

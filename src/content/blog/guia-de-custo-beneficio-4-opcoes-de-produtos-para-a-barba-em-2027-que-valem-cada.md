@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 4 Opções de Produtos para a barba em 2027 Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 4 Opções de Produtos para a barba em 2027 Que Valem Cada Centavo"
 pubDate: "2026-12-22"
-heroImage: "/images/guia-de-custo-beneficio-4-opcoes-de-produtos-para-a-barba-em-2027-que-valem-cada.jpg"
+heroImage: "https://images.pexels.com/photos/8266768/pexels-photo-8266768.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com barba"
   - "produtos para barba"

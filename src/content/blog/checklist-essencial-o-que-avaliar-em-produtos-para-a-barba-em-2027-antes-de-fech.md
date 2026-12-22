@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Produtos para a barba em 2027 Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Produtos para a barba em 2027 Antes de Fechar Pedido"
 pubDate: "2026-12-22"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-produtos-para-a-barba-em-2027-antes-de-fech.jpg"
+heroImage: "https://images.pexels.com/photos/8789616/pexels-photo-8789616.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com barba"
   - "produtos de barba"

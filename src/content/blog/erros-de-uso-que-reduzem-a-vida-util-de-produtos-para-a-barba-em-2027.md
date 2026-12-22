@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Produtos para a barba em 2027"
 description: "Evite erros que reduzem a vida útil dos seus produtos para barba em 2027. Descubra os segredos para cuidar bem do seu kit de barbear e economizar dinheiro."
 pubDate: "2026-12-22"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-produtos-para-a-barba-em-2027.jpg"
+heroImage: "https://images.pexels.com/photos/30473035/pexels-photo-30473035.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "vida útil"
   - "tesoura barbear"

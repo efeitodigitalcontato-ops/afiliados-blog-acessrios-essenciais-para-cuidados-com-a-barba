@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Produtos para a barba em 2027: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Produtos para a barba em 2027: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-22"
-heroImage: "/images/guia-definitivo-de-produtos-para-a-barba-em-2027-o-que-ninguem-te-conta-antes-da.jpg"
+heroImage: "https://images.pexels.com/photos/8789590/pexels-photo-8789590.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com barba"
   - "produtos de barbear"
