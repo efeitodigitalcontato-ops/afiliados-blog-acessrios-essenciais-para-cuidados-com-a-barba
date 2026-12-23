@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Maquina de barbear mondial carregador Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Maquina de barbear mondial carregador Bom e Barato Existe?"
 pubDate: "2026-12-23"
-heroImage: "/images/guia-rapido-de-compra-maquina-de-barbear-mondial-carregador-bom-e-barato-existe.jpg"
+heroImage: "https://images.pexels.com/photos/5700044/pexels-photo-5700044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbearia"
   - "produtos de cuidados pessoais"

@@ -2,7 +2,7 @@
 title: "Como Escolher máquina de barbear mondial Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher máquina de barbear mondial Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-23"
-heroImage: "/images/como-escolher-maquina-de-barbear-mondial-sem-jogar-dinheiro-fora-passo-a-passo.jpg"
+heroImage: "https://images.pexels.com/photos/5700063/pexels-photo-5700063.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear"
   - "Mondial"

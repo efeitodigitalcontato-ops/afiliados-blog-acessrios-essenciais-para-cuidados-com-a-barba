@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Maquina de barbear mondial americanas Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Maquina de barbear mondial americanas Respondidas por Especialistas"
 pubDate: "2026-12-23"
-heroImage: "/images/perguntas-frequentes-sobre-maquina-de-barbear-mondial-americanas-respondidas-por.jpg"
+heroImage: "https://images.pexels.com/photos/19225258/pexels-photo-19225258.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear"
   - "maquina de barbear mondial americana"

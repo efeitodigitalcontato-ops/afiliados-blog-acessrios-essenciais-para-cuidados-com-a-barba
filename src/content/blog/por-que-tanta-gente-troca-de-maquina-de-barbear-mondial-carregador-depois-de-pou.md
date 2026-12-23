@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Maquina de barbear mondial carregador Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Maquina de barbear mondial carregador Depois de Poucos Meses?"
 pubDate: "2026-12-23"
-heroImage: "/images/por-que-tanta-gente-troca-de-maquina-de-barbear-mondial-carregador-depois-de-pou.jpg"
+heroImage: "https://images.pexels.com/photos/38095094/pexels-photo-38095094.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear"
   - "Mondial carregador"

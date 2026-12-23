@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Máquina de barbear mondial hair stylo: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Máquina de barbear mondial hair stylo: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-23"
-heroImage: "/images/barato-vs-premium-em-maquina-de-barbear-mondial-hair-stylo-onde-realmente-compen.jpg"
+heroImage: "https://images.pexels.com/photos/1813346/pexels-photo-1813346.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear"
   - "mondial hair stylo"

@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Máquina de barbear mondial cr7 que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Máquina de barbear mondial cr7 que Você Precisa Saber"
 pubDate: "2026-12-23"
-heroImage: "/images/mitos-e-verdades-sobre-maquina-de-barbear-mondial-cr7-que-voce-precisa-saber.jpg"
+heroImage: "https://images.pexels.com/photos/14286749/pexels-photo-14286749.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina-de-barbear-mondial-cr7"
   - "cuidados-com-a-pele"

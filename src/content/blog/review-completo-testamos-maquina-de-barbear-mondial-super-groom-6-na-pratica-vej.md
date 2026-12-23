@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Maquina de barbear mondial super groom 6 na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Maquina de barbear mondial super groom 6 na Prática — Veja o Veredito"
 pubDate: "2026-12-23"
-heroImage: "/images/review-completo-testamos-maquina-de-barbear-mondial-super-groom-6-na-pratica-vej.jpg"
+heroImage: "https://images.pexels.com/photos/28208787/pexels-photo-28208787.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina-de-barbear-mondial-super-groom-6"
   - "cuidados-com-a-pele"

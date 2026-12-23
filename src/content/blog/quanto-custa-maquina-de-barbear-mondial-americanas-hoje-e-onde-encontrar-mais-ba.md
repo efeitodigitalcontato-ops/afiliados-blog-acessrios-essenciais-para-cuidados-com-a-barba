@@ -2,7 +2,7 @@
 title: "Quanto Custa Maquina de barbear mondial americanas Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Maquina de barbear mondial americanas Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-23"
-heroImage: "/images/quanto-custa-maquina-de-barbear-mondial-americanas-hoje-e-onde-encontrar-mais-ba.jpg"
+heroImage: "https://images.pexels.com/photos/12304514/pexels-photo-12304514.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina-de-barbear-mondial-americana"
   - "economizar-na-compra"

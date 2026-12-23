@@ -2,7 +2,7 @@
 title: "Alternativas a Máquina de barbear mondial hair stylo: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Máquina de barbear mondial hair stylo: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-23"
-heroImage: "/images/alternativas-a-maquina-de-barbear-mondial-hair-stylo-opcoes-economicas-que-surpr.jpg"
+heroImage: "https://images.pexels.com/photos/5700044/pexels-photo-5700044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear econômica"
   - "alternativa à Mondial Hair Stylo"

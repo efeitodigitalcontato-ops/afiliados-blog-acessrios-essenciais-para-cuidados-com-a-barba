@@ -2,7 +2,7 @@
 title: "6 Recursos Indispensáveis que Todo Bom máquina de barbear mondial super groom Precisa Ter"
 description: "6 Recursos Indispensáveis que Todo Bom máquina de barbear mondial super groom Precisa Ter"
 pubDate: "2026-12-23"
-heroImage: "/images/6-recursos-indispensaveis-que-todo-bom-maquina-de-barbear-mondial-super-groom-pr.jpg"
+heroImage: "https://images.pexels.com/photos/5568403/pexels-photo-5568403.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear-se"
   - "cuidados pessoais"

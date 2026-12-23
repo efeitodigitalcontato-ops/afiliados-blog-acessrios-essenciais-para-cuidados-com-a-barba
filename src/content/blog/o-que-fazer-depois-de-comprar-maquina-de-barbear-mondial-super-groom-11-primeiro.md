@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Maquina de barbear mondial super groom 11: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Maquina de barbear mondial super groom 11: Primeiros Ajustes"
 pubDate: "2026-12-23"
-heroImage: "/images/o-que-fazer-depois-de-comprar-maquina-de-barbear-mondial-super-groom-11-primeiro.jpg"
+heroImage: "https://images.pexels.com/photos/5700063/pexels-photo-5700063.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear masculino"
   - "cuidados com a pele"

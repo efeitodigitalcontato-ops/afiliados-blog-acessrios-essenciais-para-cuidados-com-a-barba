@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Máquina de barbear mondial cr7: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Máquina de barbear mondial cr7: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-23"
-heroImage: "/images/guia-definitivo-de-maquina-de-barbear-mondial-cr7-o-que-ninguem-te-conta-antes-d.jpg"
+heroImage: "https://images.pexels.com/photos/16407082/pexels-photo-16407082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear"
   - "depilação facial masculina"

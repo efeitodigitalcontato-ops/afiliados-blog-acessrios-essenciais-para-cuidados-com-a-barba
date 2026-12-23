@@ -2,7 +2,7 @@
 title: "Qual Marca de Maquina de barbear mondial é boa Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Maquina de barbear mondial é boa Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-23"
-heroImage: "/images/qual-marca-de-maquina-de-barbear-mondial-e-boa-tem-melhor-assistencia-e-garantia.jpg"
+heroImage: "https://images.pexels.com/photos/39559264/pexels-photo-39559264.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "qual"
   - "marca"

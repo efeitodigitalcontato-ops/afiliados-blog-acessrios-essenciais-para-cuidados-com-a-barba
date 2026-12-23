@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Maquina de barbear mondial super groom 10 Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Maquina de barbear mondial super groom 10 Comum de um Profissional"
 pubDate: "2026-12-23"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-maquina-de-barbear-mondial-super-groom-10-.jpg"
+heroImage: "https://images.pexels.com/photos/19225258/pexels-photo-19225258.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aparador de barba"
   - "Mondial Super Groom 10"

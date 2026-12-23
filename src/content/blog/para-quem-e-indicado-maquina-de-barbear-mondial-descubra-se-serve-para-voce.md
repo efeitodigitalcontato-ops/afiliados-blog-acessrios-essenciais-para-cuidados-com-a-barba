@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Máquina de barbear mondial? Descubra se Serve para Você"
 description: "Dê um passo além na depilação facial e corporal com uma máquina de barbear Mondial. Descubra se ela atende às suas necessidades sem comprometer a qualidade."
 pubDate: "2026-12-23"
-heroImage: "/images/para-quem-e-indicado-maquina-de-barbear-mondial-descubra-se-serve-para-voce.jpg"
+heroImage: "https://images.pexels.com/photos/3687956/pexels-photo-3687956.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear mondial"
   - "depilação facial"

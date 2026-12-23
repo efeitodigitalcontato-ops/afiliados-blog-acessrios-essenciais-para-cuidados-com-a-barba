@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Maquina de barbear mondial super groom 11"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Maquina de barbear mondial super groom 11"
 pubDate: "2026-12-23"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-maquina-de-barbear-mondial-super.jpg"
+heroImage: "https://images.pexels.com/photos/39559264/pexels-photo-39559264.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina para barbear"
   - "trocar aparelho de barbear"

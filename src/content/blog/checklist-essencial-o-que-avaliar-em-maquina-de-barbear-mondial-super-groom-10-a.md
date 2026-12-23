@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Maquina de barbear mondial super groom 10 Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Maquina de barbear mondial super groom 10 Antes de Fechar Pedido"
 pubDate: "2026-12-23"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-maquina-de-barbear-mondial-super-groom-10-a.jpg"
+heroImage: "https://images.pexels.com/photos/5700052/pexels-photo-5700052.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquina-de-barbeador-mondial"
   - "super-groom-10"

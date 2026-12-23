@@ -2,7 +2,7 @@
 title: "Manutenção de Máquina de barbear mondial super groom: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Máquina de barbear mondial super groom: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-23"
-heroImage: "/images/manutencao-de-maquina-de-barbear-mondial-super-groom-cuidados-simples-que-evitam.jpg"
+heroImage: "https://images.pexels.com/photos/6956309/pexels-photo-6956309.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear-se"
   - "cuidados com máquina de barbear"
