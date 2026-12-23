@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual manutenção barba italiana Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual manutenção barba italiana Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-23"
-heroImage: "/images/veredito-final-qual-manutencao-barba-italiana-vale-mais-a-pena-comprar-hoje.jpg"
+heroImage: "https://images.pexels.com/photos/6007400/pexels-photo-6007400.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barba italiana"
   - "cuidados com a barba"

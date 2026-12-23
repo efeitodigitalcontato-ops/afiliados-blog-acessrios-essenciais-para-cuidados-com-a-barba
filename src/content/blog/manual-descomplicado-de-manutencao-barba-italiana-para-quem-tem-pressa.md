@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Manutenção barba italiana para Quem Tem Pressa"
 description: "Manual Descomplicado de Manutenção barba italiana para Quem Tem Pressa"
 pubDate: "2026-12-23"
-heroImage: "/images/manual-descomplicado-de-manutencao-barba-italiana-para-quem-tem-pressa.jpg"
+heroImage: "https://images.pexels.com/photos/4625629/pexels-photo-4625629.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção da barba italiana"
   - "produtos para cuidados com a barba"

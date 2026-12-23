@@ -2,7 +2,7 @@
 title: "Quanto Custa Manutenção barba italiana Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Manutenção barba italiana Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-23"
-heroImage: "/images/quanto-custa-manutencao-barba-italiana-hoje-e-onde-encontrar-mais-barato.jpg"
+heroImage: "https://images.pexels.com/photos/10024230/pexels-photo-10024230.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barba italiana"
   - "cuidados com a barba"

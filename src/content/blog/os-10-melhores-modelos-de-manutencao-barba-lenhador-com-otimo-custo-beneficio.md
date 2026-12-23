@@ -2,7 +2,7 @@
 title: "Os 10 Melhores Modelos de Manutencao barba lenhador com Ótimo Custo-Benefício"
 description: "Os 10 Melhores Modelos de Manutencao barba lenhador com Ótimo Custo-Benefício"
 pubDate: "2026-12-23"
-heroImage: "/images/os-10-melhores-modelos-de-manutencao-barba-lenhador-com-otimo-custo-beneficio.jpg"
+heroImage: "https://images.pexels.com/photos/6530773/pexels-photo-6530773.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "melhores"
   - "modelos"

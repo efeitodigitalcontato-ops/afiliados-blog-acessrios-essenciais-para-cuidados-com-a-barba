@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Como fazer a manutenção da barba por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Como fazer a manutenção da barba por Muito Mais Tempo"
 pubDate: "2026-12-23"
-heroImage: "/images/dicas-praticas-para-aproveitar-como-fazer-a-manutencao-da-barba-por-muito-mais-t.jpg"
+heroImage: "https://images.pexels.com/photos/9709013/pexels-photo-9709013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com barbas"
   - "produtos para barba"

@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Como fazer a manutenção da barba Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Como fazer a manutenção da barba Sem Depender de Vendedor"
 pubDate: "2026-12-23"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-como-fazer-a-manutencao-da-barba-sem-depend.jpg"
+heroImage: "https://images.pexels.com/photos/10586306/pexels-photo-10586306.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com a barba"
   - "kit de barbear"

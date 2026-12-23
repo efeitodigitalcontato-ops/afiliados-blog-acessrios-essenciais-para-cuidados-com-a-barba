@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Manutenção da barba na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Manutenção da barba na Prática — Veja o Veredito"
 pubDate: "2026-12-23"
-heroImage: "/images/review-completo-testamos-manutencao-da-barba-na-pratica-veja-o-veredito.jpg"
+heroImage: "https://images.pexels.com/photos/8867483/pexels-photo-8867483.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com a barba"
   - "produtos de barbear"

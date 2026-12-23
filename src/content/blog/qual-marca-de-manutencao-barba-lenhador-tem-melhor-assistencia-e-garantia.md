@@ -2,7 +2,7 @@
 title: "Qual Marca de Manutencao barba lenhador Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Manutencao barba lenhador Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-23"
-heroImage: "/images/qual-marca-de-manutencao-barba-lenhador-tem-melhor-assistencia-e-garantia.jpg"
+heroImage: "https://images.pexels.com/photos/19664862/pexels-photo-19664862.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutencao-barba"
   - "lenhador"

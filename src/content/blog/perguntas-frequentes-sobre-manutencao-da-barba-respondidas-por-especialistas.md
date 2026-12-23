@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Manutenção da barba Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Manutenção da barba Respondidas por Especialistas"
 pubDate: "2026-12-23"
-heroImage: "/images/perguntas-frequentes-sobre-manutencao-da-barba-respondidas-por-especialistas.jpg"
+heroImage: "https://images.pexels.com/photos/6080361/pexels-photo-6080361.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barba"
   - "cuidados com a barba"

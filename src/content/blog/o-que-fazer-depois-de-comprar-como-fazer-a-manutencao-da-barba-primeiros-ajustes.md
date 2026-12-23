@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Como fazer a manutenção da barba: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Como fazer a manutenção da barba: Primeiros Ajustes"
 pubDate: "2026-12-23"
-heroImage: "/images/o-que-fazer-depois-de-comprar-como-fazer-a-manutencao-da-barba-primeiros-ajustes.jpg"
+heroImage: "https://images.pexels.com/photos/10586306/pexels-photo-10586306.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barba"
   - "cuidados com a barba"

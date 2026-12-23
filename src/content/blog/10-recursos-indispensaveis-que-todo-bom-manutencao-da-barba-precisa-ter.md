@@ -2,7 +2,7 @@
 title: "10 Recursos Indispensáveis que Todo Bom manutenção da barba Precisa Ter"
 description: "10 Recursos Indispensáveis que Todo Bom manutenção da barba Precisa Ter"
 pubDate: "2026-12-23"
-heroImage: "/images/10-recursos-indispensaveis-que-todo-bom-manutencao-da-barba-precisa-ter.jpg"
+heroImage: "https://images.pexels.com/photos/6007400/pexels-photo-6007400.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção da barba"
   - "produtos para barbas"

@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Manutenção barba italiana: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Manutenção barba italiana: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-23"
-heroImage: "/images/barato-vs-premium-em-manutencao-barba-italiana-onde-realmente-compensa-investir.jpg"
+heroImage: "https://images.pexels.com/photos/6007400/pexels-photo-6007400.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barba italiana"
   - "manutenção de barbas"

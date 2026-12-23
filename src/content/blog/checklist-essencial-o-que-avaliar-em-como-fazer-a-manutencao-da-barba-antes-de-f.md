@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Como fazer a manutenção da barba Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Como fazer a manutenção da barba Antes de Fechar Pedido"
 pubDate: "2026-12-23"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-como-fazer-a-manutencao-da-barba-antes-de-f.jpg"
+heroImage: "https://images.pexels.com/photos/10586306/pexels-photo-10586306.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidado de barba"
   - "manutenção da barba"

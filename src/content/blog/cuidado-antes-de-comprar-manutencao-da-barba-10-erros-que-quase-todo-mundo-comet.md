@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Manutenção da barba: 10 Erros Que Quase Todo Mundo Comete"
 description: "Descubra os principais erros ao comprar manutenção para barbas e aprenda como evitar gastos desnecessários com produtos inadequados."
 pubDate: "2026-12-23"
-heroImage: "/images/cuidado-antes-de-comprar-manutencao-da-barba-10-erros-que-quase-todo-mundo-comet.jpg"
+heroImage: "https://images.pexels.com/photos/7322313/pexels-photo-7322313.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados com a barba"
   - "manutenção da barba"

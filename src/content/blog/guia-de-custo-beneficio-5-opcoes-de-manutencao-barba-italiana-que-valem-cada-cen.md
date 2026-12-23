@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 5 Opções de Manutenção barba italiana Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 5 Opções de Manutenção barba italiana Que Valem Cada Centavo"
 pubDate: "2026-12-23"
-heroImage: "/images/guia-de-custo-beneficio-5-opcoes-de-manutencao-barba-italiana-que-valem-cada-cen.jpg"
+heroImage: "https://images.pexels.com/photos/5853391/pexels-photo-5853391.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção da barba"
   - "barbas italianas"

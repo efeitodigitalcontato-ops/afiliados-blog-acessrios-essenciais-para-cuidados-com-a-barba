@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Como fazer a manutenção da barba"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Como fazer a manutenção da barba"
 pubDate: "2026-12-23"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-como-fazer-a-manutencao-da-barba.jpg"
+heroImage: "https://images.pexels.com/photos/7697668/pexels-photo-7697668.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutencao-barbearia"
   - "dicas-masculinas"

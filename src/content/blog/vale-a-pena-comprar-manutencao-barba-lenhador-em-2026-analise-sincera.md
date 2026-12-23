@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Manutencao barba lenhador em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Manutencao barba lenhador em 2026? Análise Sincera"
 pubDate: "2026-12-23"
-heroImage: "/images/vale-a-pena-comprar-manutencao-barba-lenhador-em-2026-analise-sincera.jpg"
+heroImage: "https://images.pexels.com/photos/17765568/pexels-photo-17765568.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Manutenção Barba Lenhador"
   - "Cuidados com a pele do rosto"
