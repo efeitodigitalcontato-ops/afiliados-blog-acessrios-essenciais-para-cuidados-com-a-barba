@@ -2,7 +2,7 @@
 title: "Cinco inovações tecnológicas presentes nas novas máquinas de barbear"
 description: "Cinco inovações tecnológicas presentes nas novas máquinas de barbear"
 pubDate: "2026-12-23"
-heroImage: "/images/cinco-inovacoes-tecnologicas-presentes-nas-novas-maquinas-de-barbear.jpg"
+heroImage: "https://images.pexels.com/photos/8438916/pexels-photo-8438916.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquinas de barbear"
   - "tecnologia na depilação facial"

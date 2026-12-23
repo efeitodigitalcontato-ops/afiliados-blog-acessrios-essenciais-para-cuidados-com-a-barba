@@ -2,7 +2,7 @@
 title: "Erros comuns ao usar a máquina de barbear que estragam sua pele"
 description: "Erros comuns ao usar a máquina de barbear que estragam sua pele"
 pubDate: "2026-12-23"
-heroImage: "/images/erros-comuns-ao-usar-a-maquina-de-barbear-que-estragam-sua-pele.jpg"
+heroImage: "https://images.pexels.com/photos/14350435/pexels-photo-14350435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "erros"
   - "comuns"

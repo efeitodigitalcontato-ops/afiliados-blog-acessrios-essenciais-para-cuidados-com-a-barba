@@ -2,7 +2,7 @@
 title: "Sete erros imperdoáveis na hora de escolher uma máquina de barbear"
 description: "Sete erros imperdoáveis na hora de escolher uma máquina de barbear"
 pubDate: "2026-12-23"
-heroImage: "/images/sete-erros-imperdoaveis-na-hora-de-escolher-uma-maquina-de-barbear.jpg"
+heroImage: "https://images.pexels.com/photos/5700044/pexels-photo-5700044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear"
   - "máquina de barbear"

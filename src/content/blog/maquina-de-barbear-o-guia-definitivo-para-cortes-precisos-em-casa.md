@@ -2,7 +2,7 @@
 title: "Máquina de barbear: O guia definitivo para cortes precisos em casa"
 description: "Máquina de barbear: O guia definitivo para cortes precisos em casa"
 pubDate: "2026-12-23"
-heroImage: "/images/maquina-de-barbear-o-guia-definitivo-para-cortes-precisos-em-casa.jpg"
+heroImage: "https://images.pexels.com/photos/19664863/pexels-photo-19664863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "maquina"
   - "barbear"

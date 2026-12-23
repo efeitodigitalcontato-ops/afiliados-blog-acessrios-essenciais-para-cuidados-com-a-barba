@@ -2,7 +2,7 @@
 title: "Por que sua máquina de barbear está puxando os pelos? Descubra agora"
 description: "Descubra por que sua máquina de barbear está puxando os pelos e como evitar isso em um artigo rico sobre escolha, manutenção e comparações."
 pubDate: "2026-12-23"
-heroImage: "/images/por-que-sua-maquina-de-barbear-esta-puxando-os-pelos-descubra-agora.jpg"
+heroImage: "https://images.pexels.com/photos/13386929/pexels-photo-13386929.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquinas-de-barbear"
   - "cuidados-com-a-pele"

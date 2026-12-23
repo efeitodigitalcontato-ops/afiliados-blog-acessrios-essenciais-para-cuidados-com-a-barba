@@ -2,7 +2,7 @@
 title: "Análise completa: Testamos a máquina de barbear mais vendida do mercado"
 description: "Análise completa: Testamos a máquina de barbear mais vendida do mercado"
 pubDate: "2026-12-23"
-heroImage: "/images/analise-completa-testamos-a-maquina-de-barbear-mais-vendida-do-mercado.jpg"
+heroImage: "https://images.pexels.com/photos/3654938/pexels-photo-3654938.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear"
   - "Philips Norelco MG3750/49"

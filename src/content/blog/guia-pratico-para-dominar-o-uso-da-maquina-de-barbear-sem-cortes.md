@@ -2,7 +2,7 @@
 title: "Guia prático para dominar o uso da máquina de barbear sem cortes"
 description: "Guia prático para dominar o uso da máquina de barbear sem cortes"
 pubDate: "2026-12-23"
-heroImage: "/images/guia-pratico-para-dominar-o-uso-da-maquina-de-barbear-sem-cortes.jpg"
+heroImage: "https://images.pexels.com/photos/7697234/pexels-photo-7697234.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear sem cortes"
   - "cuidados pessoais masculinos"

@@ -2,7 +2,7 @@
 title: "Guia de manutenção: Como afiar e cuidar da sua máquina de barbear"
 description: "Guia de manutenção: Como afiar e cuidar da sua máquina de barbear"
 pubDate: "2026-12-23"
-heroImage: "/images/guia-de-manutencao-como-afiar-e-cuidar-da-sua-maquina-de-barbear.jpg"
+heroImage: "https://images.pexels.com/photos/11287869/pexels-photo-11287869.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear"
   - "afiar máquina de barbear"

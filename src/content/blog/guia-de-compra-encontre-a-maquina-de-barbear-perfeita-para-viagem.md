@@ -2,7 +2,7 @@
 title: "Guia de compra: Encontre a máquina de barbear perfeita para viagem"
 description: "Guia de compra: Encontre a máquina de barbear perfeita para viagem"
 pubDate: "2026-12-23"
-heroImage: "/images/guia-de-compra-encontre-a-maquina-de-barbear-perfeita-para-viagem.jpg"
+heroImage: "https://images.pexels.com/photos/6050124/pexels-photo-6050124.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barba"
   - "cuidados pessoais"

@@ -2,7 +2,7 @@
 title: "Vale a pena comprar uma máquina de barbear importada? Nós testamos!"
 description: "Descubra se vale realmente a pena investir em uma máquina de barbear importada e saiba como escolher o modelo ideal para você."
 pubDate: "2026-12-23"
-heroImage: "/images/vale-a-pena-comprar-uma-maquina-de-barbear-importada-nos-testamos.jpg"
+heroImage: "https://images.pexels.com/photos/6956309/pexels-photo-6956309.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear importado"
   - "máquina de cortar cabelo"

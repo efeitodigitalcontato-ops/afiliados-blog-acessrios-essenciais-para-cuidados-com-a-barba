@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre a máquina de barbear que irrita a pele sensível"
 description: "Mitos e verdades sobre a máquina de barbear que irrita a pele sensível"
 pubDate: "2026-12-23"
-heroImage: "/images/mitos-e-verdades-sobre-a-maquina-de-barbear-que-irrita-a-pele-sensivel.jpg"
+heroImage: "https://images.pexels.com/photos/6337157/pexels-photo-6337157.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear pele sensível"
   - "máquina de barbear irritação"

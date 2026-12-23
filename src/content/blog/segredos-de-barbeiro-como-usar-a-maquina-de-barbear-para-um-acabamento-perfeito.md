@@ -2,7 +2,7 @@
 title: "Segredos de barbeiro: Como usar a máquina de barbear para um acabamento perfeito"
 description: "Segredos de barbeiro: Como usar a máquina de barbear para um acabamento perfeito"
 pubDate: "2026-12-23"
-heroImage: "/images/segredos-de-barbeiro-como-usar-a-maquina-de-barbear-para-um-acabamento-perfeito.jpg"
+heroImage: "https://images.pexels.com/photos/7919425/pexels-photo-7919425.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear-se"
   - "cuidados com a barba"

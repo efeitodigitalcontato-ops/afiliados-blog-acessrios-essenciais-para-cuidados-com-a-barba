@@ -2,7 +2,7 @@
 title: "Como limpar sua máquina de barbear e triplicar a vida útil do aparelho"
 description: "Como limpar sua máquina de barbear e triplicar a vida útil do aparelho"
 pubDate: "2026-12-23"
-heroImage: "/images/como-limpar-sua-maquina-de-barbear-e-triplicar-a-vida-util-do-aparelho.jpg"
+heroImage: "https://images.pexels.com/photos/3998418/pexels-photo-3998418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear"
   - "limpeza regular"

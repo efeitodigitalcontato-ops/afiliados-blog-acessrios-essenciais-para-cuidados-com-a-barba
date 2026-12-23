@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber antes de investir em uma máquina de barbear profissional"
 description: "Descubra tudo o que você precisa saber antes de investir em uma máquina de barbear profissional. Saiba quais são as melhores opções e como escolher a ideal para suas necessidades."
 pubDate: "2026-12-23"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-antes-de-investir-em-uma-maquina-de-barbear-profis.jpg"
+heroImage: "https://images.pexels.com/photos/7518746/pexels-photo-7518746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear profissional"
   - "escolha da máquina de barbear"

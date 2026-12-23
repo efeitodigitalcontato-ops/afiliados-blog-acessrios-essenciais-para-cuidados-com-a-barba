@@ -2,7 +2,7 @@
 title: "Descubra como a máquina de barbear certa pode transformar seu visual em minutos"
 description: "Descubra como escolher e usar uma máquina de barbear para obter um visual perfeito em minutos. Conheça as melhores opções do mercado, com comparação detalhada."
 pubDate: "2026-12-23"
-heroImage: "/images/descubra-como-a-maquina-de-barbear-certa-pode-transformar-seu-visual-em-minutos.jpg"
+heroImage: "https://images.pexels.com/photos/5700044/pexels-photo-5700044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear"
   - "aparelhos para barba"

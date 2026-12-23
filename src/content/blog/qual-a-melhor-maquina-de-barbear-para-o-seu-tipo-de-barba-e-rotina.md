@@ -2,7 +2,7 @@
 title: "Qual a melhor máquina de barbear para o seu tipo de barba e rotina?"
 description: "Qual a melhor máquina de barbear para o seu tipo de barba e rotina?"
 pubDate: "2026-12-23"
-heroImage: "/images/qual-a-melhor-maquina-de-barbear-para-o-seu-tipo-de-barba-e-rotina.jpg"
+heroImage: "https://images.pexels.com/photos/5700044/pexels-photo-5700044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear"
   - "melhor opção"

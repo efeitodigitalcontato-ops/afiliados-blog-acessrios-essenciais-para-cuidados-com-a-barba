@@ -2,7 +2,7 @@
 title: "Rotina de cuidados masculinos: O papel fundamental da máquina de barbear"
 description: "Rotina de cuidados masculinos: O papel fundamental da máquina de barbear"
 pubDate: "2026-12-23"
-heroImage: "/images/rotina-de-cuidados-masculinos-o-papel-fundamental-da-maquina-de-barbear.jpg"
+heroImage: "https://images.pexels.com/photos/14350435/pexels-photo-14350435.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidados masculinos"
   - "barba perfeita"

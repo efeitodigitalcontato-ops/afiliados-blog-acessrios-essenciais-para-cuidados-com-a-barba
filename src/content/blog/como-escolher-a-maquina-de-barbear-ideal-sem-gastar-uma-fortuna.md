@@ -2,7 +2,7 @@
 title: "Como escolher a máquina de barbear ideal sem gastar uma fortuna"
 description: "Descubra os segredos para escolher uma máquina de barbear ideal sem gastar demais. Neste artigo completo, você aprenderá a selecionar o modelo perfeito que atenda às suas necessidades e ao seu orçamento."
 pubDate: "2026-12-23"
-heroImage: "/images/como-escolher-a-maquina-de-barbear-ideal-sem-gastar-uma-fortuna.jpg"
+heroImage: "https://images.pexels.com/photos/5700044/pexels-photo-5700044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear"
   - "escolher máquina de barbear"

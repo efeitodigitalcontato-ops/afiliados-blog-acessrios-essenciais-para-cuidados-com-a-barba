@@ -2,7 +2,7 @@
 title: "Lâmina vs máquina de barbear: Qual a escolha ideal para o seu dia a dia?"
 description: "Lâmina vs máquina de barbear: Qual a escolha ideal para o seu dia a dia?"
 pubDate: "2026-12-23"
-heroImage: "/images/lamina-vs-maquina-de-barbear-qual-a-escolha-ideal-para-o-seu-dia-a-dia.jpg"
+heroImage: "https://images.pexels.com/photos/36213960/pexels-photo-36213960.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "lâmina de barbear"
   - "máquina de barbear"

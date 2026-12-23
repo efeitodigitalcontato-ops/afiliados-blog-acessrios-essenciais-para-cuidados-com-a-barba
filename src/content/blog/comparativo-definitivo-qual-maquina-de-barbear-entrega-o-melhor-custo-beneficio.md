@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: Qual máquina de barbear entrega o melhor custo-benefício?"
 description: "Comparativo definitivo: Qual máquina de barbear entrega o melhor custo-benefício?"
 pubDate: "2026-12-23"
-heroImage: "/images/comparativo-definitivo-qual-maquina-de-barbear-entrega-o-melhor-custo-beneficio.jpg"
+heroImage: "https://images.pexels.com/photos/6956309/pexels-photo-6956309.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear"
   - "custo-benefício"
