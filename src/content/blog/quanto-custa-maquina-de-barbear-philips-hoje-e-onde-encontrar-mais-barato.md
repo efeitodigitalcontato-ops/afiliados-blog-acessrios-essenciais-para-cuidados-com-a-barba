@@ -2,7 +2,7 @@
 title: "Quanto Custa Máquina de barbear Philips Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Máquina de barbear Philips Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-23"
-heroImage: "/images/quanto-custa-maquina-de-barbear-philips-hoje-e-onde-encontrar-mais-barato.jpg"
+heroImage: "https://images.pexels.com/photos/5700044/pexels-photo-5700044.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "philips"
   - "barbeador"

@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Máquina de barbear Philips por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Máquina de barbear Philips por Muito Mais Tempo"
 pubDate: "2026-12-23"
-heroImage: "/images/dicas-praticas-para-aproveitar-maquina-de-barbear-philips-por-muito-mais-tempo.jpg"
+heroImage: "https://images.pexels.com/photos/8385309/pexels-photo-8385309.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "philips-safety-gadgets"
   - "beard-care-tools"

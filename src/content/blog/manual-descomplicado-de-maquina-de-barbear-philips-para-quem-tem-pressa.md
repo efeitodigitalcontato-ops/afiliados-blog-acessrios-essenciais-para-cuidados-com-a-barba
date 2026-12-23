@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Máquina de barbear Philips para Quem Tem Pressa"
 description: "Manual Descomplicado de Máquina de barbear Philips para Quem Tem Pressa"
 pubDate: "2026-12-23"
-heroImage: "/images/manual-descomplicado-de-maquina-de-barbear-philips-para-quem-tem-pressa.jpg"
+heroImage: "https://images.pexels.com/photos/7697208/pexels-photo-7697208.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Philips"
   - "máquinas de barbear"

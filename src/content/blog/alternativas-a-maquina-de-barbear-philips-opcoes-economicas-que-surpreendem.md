@@ -2,7 +2,7 @@
 title: "Alternativas a Máquina de barbear Philips: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Máquina de barbear Philips: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-23"
-heroImage: "/images/alternativas-a-maquina-de-barbear-philips-opcoes-economicas-que-surpreendem.jpg"
+heroImage: "https://images.pexels.com/photos/5568403/pexels-photo-5568403.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear"
   - "alternativas à Philips"

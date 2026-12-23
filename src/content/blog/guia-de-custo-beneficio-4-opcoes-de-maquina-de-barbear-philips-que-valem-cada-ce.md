@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 4 Opções de Máquina de barbear Philips Que Valem Cada Centavo"
 description: "Guia de Custo-Benefício: 4 Opções de Máquina de barbear Philips Que Valem Cada Centavo"
 pubDate: "2026-12-23"
-heroImage: "/images/guia-de-custo-beneficio-4-opcoes-de-maquina-de-barbear-philips-que-valem-cada-ce.jpg"
+heroImage: "https://images.pexels.com/photos/3990307/pexels-photo-3990307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear philips"
   - "custo benefício máquina barbeadora"

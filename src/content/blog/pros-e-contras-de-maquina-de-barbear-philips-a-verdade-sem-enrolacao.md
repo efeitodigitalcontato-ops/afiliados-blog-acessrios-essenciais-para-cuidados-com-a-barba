@@ -2,7 +2,7 @@
 title: "Prós e Contras de Máquina de barbear Philips: A Verdade Sem Enrolação"
 description: "Prós e Contras de Máquina de barbear Philips: A Verdade Sem Enrolação"
 pubDate: "2026-12-23"
-heroImage: "/images/pros-e-contras-de-maquina-de-barbear-philips-a-verdade-sem-enrolacao.jpg"
+heroImage: "https://images.pexels.com/photos/8385309/pexels-photo-8385309.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear philips"
   - "prós e contras"

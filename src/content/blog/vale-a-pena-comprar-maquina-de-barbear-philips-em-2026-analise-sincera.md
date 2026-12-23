@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Máquina de barbear Philips em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Máquina de barbear Philips em 2026? Análise Sincera"
 pubDate: "2026-12-23"
-heroImage: "/images/vale-a-pena-comprar-maquina-de-barbear-philips-em-2026-analise-sincera.jpg"
+heroImage: "https://images.pexels.com/photos/39559264/pexels-photo-39559264.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear philips"
   - "2026"

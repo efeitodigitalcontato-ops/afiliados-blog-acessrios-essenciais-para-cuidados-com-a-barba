@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Máquina de barbear Philips que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Máquina de barbear Philips que Você Precisa Saber"
 pubDate: "2026-12-23"
-heroImage: "/images/mitos-e-verdades-sobre-maquina-de-barbear-philips-que-voce-precisa-saber.jpg"
+heroImage: "https://images.pexels.com/photos/18947394/pexels-photo-18947394.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear philips"
   - "mitos verdades máquinas barbear"

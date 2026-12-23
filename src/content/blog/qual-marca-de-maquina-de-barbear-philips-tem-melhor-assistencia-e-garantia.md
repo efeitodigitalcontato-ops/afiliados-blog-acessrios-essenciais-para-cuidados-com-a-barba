@@ -2,7 +2,7 @@
 title: "Qual Marca de Máquina de barbear Philips Tem Melhor Assistência e Garantia?"
 description: "Descubra quais são as melhores marcas da Philips para máquinas de barbear com assistência e garantia excepcionais. Leia nosso guia completo."
 pubDate: "2026-12-23"
-heroImage: "/images/qual-marca-de-maquina-de-barbear-philips-tem-melhor-assistencia-e-garantia.jpg"
+heroImage: "https://images.pexels.com/photos/8478333/pexels-photo-8478333.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear philips"
   - "máquina de barbear"

@@ -2,7 +2,7 @@
 title: "Testei Máquina de barbear Philips por 30 Dias: O Que Realmente Importa"
 description: "Testei Máquina de barbear Philips por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-23"
-heroImage: "/images/testei-maquina-de-barbear-philips-por-30-dias-o-que-realmente-importa.jpg"
+heroImage: "https://images.pexels.com/photos/6956311/pexels-photo-6956311.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear masculino"
   - "Philips"

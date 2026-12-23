@@ -2,7 +2,7 @@
 title: "10 Recursos Indispensáveis que Todo Bom máquina de barbear Philips Precisa Ter"
 description: "10 Recursos Indispensáveis que Todo Bom máquina de barbear Philips Precisa Ter"
 pubDate: "2026-12-23"
-heroImage: "/images/10-recursos-indispensaveis-que-todo-bom-maquina-de-barbear-philips-precisa-ter.jpg"
+heroImage: "https://images.pexels.com/photos/8385388/pexels-photo-8385388.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquinas de barbear philips"
   - "recursos indispensáveis"

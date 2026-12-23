@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Máquina de barbear Philips Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Máquina de barbear Philips Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-23"
-heroImage: "/images/pequenos-detalhes-em-maquina-de-barbear-philips-que-fazem-toda-a-diferenca-no-us.jpg"
+heroImage: "https://images.pexels.com/photos/41218214/pexels-photo-41218214.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbeador philips"
   - "cuidados pessoais masculinos"

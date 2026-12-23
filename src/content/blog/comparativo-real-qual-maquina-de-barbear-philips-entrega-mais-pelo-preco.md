@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual máquina de barbear Philips Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual máquina de barbear Philips Entrega Mais pelo Preço?"
 pubDate: "2026-12-23"
-heroImage: "/images/comparativo-real-qual-maquina-de-barbear-philips-entrega-mais-pelo-preco.jpg"
+heroImage: "https://images.pexels.com/photos/39559264/pexels-photo-39559264.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "real"

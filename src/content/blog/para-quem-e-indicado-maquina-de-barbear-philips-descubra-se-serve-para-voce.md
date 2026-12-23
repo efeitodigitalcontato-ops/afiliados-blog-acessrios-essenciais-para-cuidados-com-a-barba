@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Máquina de barbear Philips? Descubra se Serve para Você"
 description: "Para Quem É Indicado Máquina de barbear Philips? Descubra se Serve para Você"
 pubDate: "2026-12-23"
-heroImage: "/images/para-quem-e-indicado-maquina-de-barbear-philips-descubra-se-serve-para-voce.jpg"
+heroImage: "https://images.pexels.com/photos/3687956/pexels-photo-3687956.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear Philips"
   - "máquinas de barba"

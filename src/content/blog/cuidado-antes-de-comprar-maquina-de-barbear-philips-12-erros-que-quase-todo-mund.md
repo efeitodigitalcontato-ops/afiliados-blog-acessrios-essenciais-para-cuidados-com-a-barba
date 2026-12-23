@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Máquina de barbear Philips: 12 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Máquina de barbear Philips: 12 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-23"
-heroImage: "/images/cuidado-antes-de-comprar-maquina-de-barbear-philips-12-erros-que-quase-todo-mund.jpg"
+heroImage: "https://images.pexels.com/photos/9992821/pexels-photo-9992821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barba"
   - "philips"

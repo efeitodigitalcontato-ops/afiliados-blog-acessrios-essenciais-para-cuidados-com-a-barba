@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Máquina de barbear Philips: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Máquina de barbear Philips: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-23"
-heroImage: "/images/guia-definitivo-de-maquina-de-barbear-philips-o-que-ninguem-te-conta-antes-da-co.jpg"
+heroImage: "https://images.pexels.com/photos/6336662/pexels-photo-6336662.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "definitivo"

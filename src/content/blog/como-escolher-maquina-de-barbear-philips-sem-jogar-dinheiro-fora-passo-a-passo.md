@@ -2,7 +2,7 @@
 title: "Como Escolher máquina de barbear Philips Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher máquina de barbear Philips Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-23"
-heroImage: "/images/como-escolher-maquina-de-barbear-philips-sem-jogar-dinheiro-fora-passo-a-passo.jpg"
+heroImage: "https://images.pexels.com/photos/5202920/pexels-photo-5202920.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear philips"
   - "escolha de produtos"

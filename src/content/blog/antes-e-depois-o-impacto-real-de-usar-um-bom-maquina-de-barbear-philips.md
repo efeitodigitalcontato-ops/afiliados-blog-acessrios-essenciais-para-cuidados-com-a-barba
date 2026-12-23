@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom máquina de barbear Philips"
 description: "Antes e Depois: O Impacto Real de Usar um Bom máquina de barbear Philips"
 pubDate: "2026-12-23"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-maquina-de-barbear-philips.jpg"
+heroImage: "https://images.pexels.com/photos/8385309/pexels-photo-8385309.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear philips"
   - "cuidados com a pele masculina"

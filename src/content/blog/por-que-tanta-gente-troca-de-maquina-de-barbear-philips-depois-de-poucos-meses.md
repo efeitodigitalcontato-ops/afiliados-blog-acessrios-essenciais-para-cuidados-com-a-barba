@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Máquina de barbear Philips Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Máquina de barbear Philips Depois de Poucos Meses?"
 pubDate: "2026-12-23"
-heroImage: "/images/por-que-tanta-gente-troca-de-maquina-de-barbear-philips-depois-de-poucos-meses.jpg"
+heroImage: "https://images.pexels.com/photos/9258291/pexels-photo-9258291.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "barbear masculino"
   - "cuidados pessoais"

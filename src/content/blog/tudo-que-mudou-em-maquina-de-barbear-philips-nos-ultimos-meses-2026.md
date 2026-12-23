@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Máquina de barbear Philips Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Máquina de barbear Philips Nos Últimos Meses [2026]"
 pubDate: "2026-12-23"
-heroImage: "/images/tudo-que-mudou-em-maquina-de-barbear-philips-nos-ultimos-meses-2026.jpg"
+heroImage: "https://images.pexels.com/photos/1319459/pexels-photo-1319459.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "máquina de barbear philips"
   - "barbeador elétrico"
